@@ -1,6 +1,6 @@
 // 同じ github.io 上の別アプリと混ざらないよう、公開パスをキャッシュ名に含める
 const PREFIX = 'pwa:' + new URL(self.registration.scope).pathname + ':';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const CORE = ['./', 'manifest.webmanifest', 'pwa.js', 'icon-192.png', 'icon-512.png',
   'icon-maskable-512.png', 'apple-touch-icon.png'];
 const ASSETS = ['script', 'style', 'font', 'image'];
